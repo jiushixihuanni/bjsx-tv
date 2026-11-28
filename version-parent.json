@@ -1,1 +1,1 @@
-{"versionCode":78,"versionName":"1.3.74","apk":"bjsx-tv-1.3.74-parent.apk","note":"父母版 1.3.74：内置 136 台陕西电信单播源 + e.v1iptv.com 的 EPG，装父母家那台小米电视（Android 6）。此清单只给父母版读；标准版读 version.json，别装错。"}
+{"versionCode":79,"versionName":"1.3.75","apk":"bjsx-tv-1.3.75-parent.apk","note":"父母版 1.3.75：内置 136 台陕西电信单播源 + e.v1iptv.com 的 EPG；4:3 老片右侧黑边已修好（播放器换成 TextureView，画面横向铺满）。此清单只给父母版读。"}
