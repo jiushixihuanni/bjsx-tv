@@ -1,1 +1,6 @@
-{"versionCode":80,"versionName":"1.3.76","apk":"bjsx-tv-1.3.76.apk","note":"1.3.76：① 设置里「开发者信息」改为「就是喜欢你 · 一个不会代码的英语盲」；② 其余功能与 1.3.75 一致。同目录另有 bjsx-tv-1.3.76-parent.apk（父母版，只给父母家那台电视）。"}
+{
+  "apk": "bjsx-tv-1.3.77.apk",
+  "versionCode": 81,
+  "versionName": "1.3.77",
+  "note": "1.3.77：检测更新升级为「GitHub 镜像源 · 自动测速」——version.json 和 APK 同时走 raw、GitHub Pages、jsDelivr（cdn/gcore/fastly/testingcf）、gh-proxy、ghfast、cdn.gh-proxy、gh.catmak 共 10 条线路并发测速，谁先答应用谁；APK 下载前先测 64KB 头挑最快线路，失败自动换下一条。"
+}
