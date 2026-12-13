@@ -1,6 +1,1 @@
-{
-  "apk": "bjsx-tv-1.3.81-parent.apk",
-  "versionCode": 85,
-  "versionName": "1.3.81",
-  "note": "1.3.81 父母版：同标准版，首页长按确定键可以手动改某一集的剧名，改完以后重新识别不会覆盖；启动时也会读 GitHub 上的 bjsx_fix.txt 改名单。"
-}
+{"apk":"bjsx-tv-1.4.0-parent.apk","versionCode":90,"versionName":"1.4.0","note":"1.4.0 父母版：同标准版，设置按模块分五页，东马寨回忆可以在设置里单独关掉左侧显示，图标换成红幕戏台新图。"}
