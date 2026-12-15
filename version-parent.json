@@ -1,6 +1,6 @@
 {
-  "versionCode": 91,
-  "versionName": "1.4.1",
-  "apk": "bjsx-tv-1.4.1-parent.apk",
-  "note": "父母版 1.4.1：同标准版，频道的 136 台按「央视 → 陕西 → 4K → 卫视 → 其他」重排，央视台用央视网官方节目单。"
+  "versionCode": 92,
+  "versionName": "1.4.2",
+  "apk": "bjsx-tv-1.4.2-parent.apk",
+  "note": "父母版 1.4.2：频道顺序与标准版一致，央视/陕西台为电信官方单播高清（1080P），节目单用央视网官方数据。"
 }
