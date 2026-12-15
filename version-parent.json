@@ -1,1 +1,6 @@
-{"apk":"bjsx-tv-1.4.0-parent.apk","versionCode":90,"versionName":"1.4.0","note":"1.4.0 父母版：同标准版，设置按模块分五页，东马寨回忆可以在设置里单独关掉左侧显示，图标换成红幕戏台新图。"}
+{
+  "versionCode": 91,
+  "versionName": "1.4.1",
+  "apk": "bjsx-tv-1.4.1-parent.apk",
+  "note": "父母版 1.4.1：同标准版，频道的 136 台按「央视 → 陕西 → 4K → 卫视 → 其他」重排，央视台用央视网官方节目单。"
+}
